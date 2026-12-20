@@ -1,0 +1,6 @@
+{
+  "name": "MPL ID Live Standings & Playoffs Simulator",
+  "description": "Interactive Liquipedia-style MPL Indonesia Regular Season standings, Cross Table matrix, and Playoffs bracket editor with live ranking updates and 10 teams including Fontaine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
